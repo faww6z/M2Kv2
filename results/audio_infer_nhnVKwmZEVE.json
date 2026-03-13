@@ -1,0 +1,9 @@
+{
+  "video_id": "nhnVKwmZEVE",
+  "threshold": 0.5,
+  "pred_label": 1,
+  "pred_prob_child_theme": 0.6115768701607524,
+  "model_path": "/Users/fawwaz/Downloads/M2K Package for Fawwaz/m2k_child_themes/models/best_audio_mfcc_mlp.pth",
+  "mp4_path": "/Users/fawwaz/Downloads/M2K Package for Fawwaz/m2k_child_themes/temp_data/nhnVKwmZEVE/nhnVKwmZEVE.mp4",
+  "wav_path": "/Users/fawwaz/Downloads/M2K Package for Fawwaz/m2k_child_themes/temp_data/nhnVKwmZEVE/nhnVKwmZEVE.wav"
+}

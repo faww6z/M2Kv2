@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments / IDE
+.venv/
+.idea/
+
+# OS
+.DS_Store
+
+# Large/generated artifacts
+temp_data/
+models.zip
+
+# Generated datasets (rebuildable)
+audio_features.csv
+frames_child_theme.csv
+video_split.csv
+
+# Raw label sources (often private)
+Labeled Data.xlsx
+M2K Techniques.xlsx
+
+# Logs
+results/*.log

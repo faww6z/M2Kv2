@@ -1,0 +1,14 @@
+pytubefix
+opencv-python
+scenedetect
+
+pandas
+numpy
+openpyxl
+librosa
+
+Pillow
+
+torch
+torchvision
+scikit-learn

@@ -1,0 +1,10 @@
+{
+  "video_id": "nhnVKwmZEVE",
+  "threshold": 0.5,
+  "pred_label": 0,
+  "pred_prob_child_theme": 0.46350884437561035,
+  "n_frames_found": 27,
+  "seq_len_used": 32,
+  "model_path": "/Users/fawwaz/Downloads/M2K Package for Fawwaz/m2k_child_themes/models/best_resnet18_child_themes.pth",
+  "frames_dir": "/Users/fawwaz/Downloads/M2K Package for Fawwaz/m2k_child_themes/temp_data/nhnVKwmZEVE"
+}
