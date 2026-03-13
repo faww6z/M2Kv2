@@ -1,6 +1,6 @@
 # M2K Child Themes - Deliverables for #1 and #3
 
-This repo contains semester project deliverables for:
+This repo contains deliverables for:
 - #1: Inclusion of audio in the training/evaluation pipeline
 - #3: Time-resolved modeling at the ad level (ordered frame sequences)
 
